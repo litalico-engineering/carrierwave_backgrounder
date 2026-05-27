@@ -1,5 +1,9 @@
 # CarrierWave Backgrounder
 
+(2026/05/27追記)
+⚠️  このリポジトリは litalico-snabi ブランチで運用しています。
+メンテナンス手順は [litalico-snabi ブランチの README](https://github.com/litalico-engineering/carrierwave_backgrounder/blob/litalico-snabi/README.md) を参照してください。
+
 ---
 ## Maintenance Notice
 
